@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.0](https://github.com/Canner/WrenAI/compare/wren-v0.18.1...wren-v0.19.0) (2026-12-10)
+
+
+### Features
+
+* **wren:** add Apache Pinot as a data source ([#2898](https://github.com/Canner/WrenAI/issues/2898)) ([29aaa2d](https://github.com/Canner/WrenAI/commit/29aaa2d288edb3ce7a3dc53b96e8fe0cd91b5aee))
+
 ## [0.18.1](https://github.com/Canner/WrenAI/compare/wren-v0.18.0...wren-v0.18.1) (2026-12-07)
 
 
